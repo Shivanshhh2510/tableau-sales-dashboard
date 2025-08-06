@@ -1,49 +1,78 @@
-# 📊 Retail Sales Dashboard (Tableau)
+# 📊 Sales Dashboard (Tableau Project)
 
-### 🔗 [🔍 View Dashboard on Tableau Public](https://public.tableau.com/app/profile/shivansh.mishra7539/viz/SalesDashboardMajorProject/SalesDashboard)
+> 🚀 A multi-stage Tableau dashboard project focused on delivering dynamic insights into retail sales data with KPIs, trend analyses, and subcategory performance — built from scratch!
 
 <p align="center">
-  <img src="dashboard-preview.png" alt="Sales Dashboard Screenshot" width="90%">
+  <img src="dashboard-preview.png" alt="Sales Dashboard Preview" width="90%">
 </p>
 
 ---
 
-## 🧾 Project Overview
+## 🛠️ Project Structure
 
-This Tableau dashboard is designed to provide **insightful, interactive analysis** of sales data.
+This dashboard was developed in **4 structured stages**:
 
-Key features:
-- 💰 **Total Sales**, **Profit**, and **Quantity Sold** KPIs
-- 📈 Monthly & Year-over-Year trends
-- 📦 Subcategory-level breakdowns with profit/loss comparison
-- 📊 Dual-axis trends showing high/low-performing periods
-
----
-
-## 💡 What Problem Does It Solve?
-
-Retail decision-makers often struggle to identify which products or time periods are driving or dragging sales. This dashboard:
-- Provides instant trend visibility
-- Identifies profitable vs. loss-generating subcategories
-- Enables YoY comparisons for planning
+| Stage | Description |
+|-------|-------------|
+| ✅ Stage 1 | Requirement Analysis — Defined KPIs, goals & user needs |
+| ✅ Stage 2 | Data Cleaning & Formatting — Structured Excel data for Tableau |
+| ✅ Stage 3 | Chart Building — Designed KPI cards, trend lines, subcategory views |
+| ✅ Stage 4 | Final Dashboard Optimization — Layout, interactivity & polish |
 
 ---
 
-## 🛠 Tools Used
+## ✨ Key Features
 
-- **Tableau Public**
-- **Excel** for dataset
-- Basic data cleaning & KPI logic
-
----
-
-## 📁 Files Included
-
-- `dashboard-preview.png` – Screenshot of the dashboard
-- `README.md` – Project summary and links
+- 💰 **KPI Cards** — Total Sales, Profit, and Quantity with YoY comparison
+- 📈 **Monthly Trend Charts** — Visualize highs/lows in performance across KPIs
+- 🧠 **Subcategory Comparison** — Sales & profit by product types across years
+- 📆 **Weekly Sales & Profit** — Line charts with average benchmarks
+- 🔍 **User-Driven Year Filter** — Select a year to explore insights dynamically
 
 ---
 
-## 🤝 Let’s Connect!
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivansh-mishra-855a0925a/)
+## 📈 Final Dashboard Snapshot
+
+> ✅ Dashboard now LIVE on Tableau Public → [**View Here**](https://public.tableau.com/app/profile/shivansh.mishra7539/viz/SalesDashboardMajorProject/SalesDashboard)
+
+Designed to empower business stakeholders and data teams with:
+- **Dynamic storytelling**
+- **Interactive visualizations**
+- **Instant performance insights**
+
+---
+
+## 🧪 Tools Used
+
+- Tableau Public
+- Microsoft Excel (data source)
+- Data cleaning & logic building for trends and KPIs
+
+---
+
+## 🔁 Project Journey Highlights
+
+- ✅ Used a structured 4-phase approach: Analysis → Cleaning → Charting → Design
+- ✅ Added YoY comparison, average benchmarks, and color-coded insights
+- ✅ Built and tested every element for visual clarity and user friendliness
+- ✅ Completed the project solo as part of my ongoing Data Analytics learning journey
+
+---
+
+## 📁 Files in This Repo
+
+- `dashboard-preview.png` – Dashboard screenshot
+- `README.md` – Project story and summary
+- *(Optional)* `superstore_data.xlsx` – Dataset used (if public)
+
+---
+
+## 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivansh-mishra-855a0925a/)
 [![Email](https://img.shields.io/badge/-Email-c14438?style=flat&logo=gmail&logoColor=white)](mailto:shivanzzz07@gmail.com)
+
+---
+
+> _“Turning raw numbers into decisions — one chart at a time.”_
+
